@@ -1,0 +1,613 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+
+#main{
+    
+    width: 100%;
+    height: 100%;
+    background-color: rgb(241, 247, 247);
+}
+
+#mark{
+    background-color: black;
+    color: white;
+    font-family: "montserrat";
+}
+
+
+/* for search bar */
+#search{
+
+    width: 100%;
+    margin: 10px;
+    background-color: white;
+   
+}
+
+#search input{
+    margin-top: 7px;
+    margin-left: 27px;
+    width: 70%;
+    height: 37px;
+    background-color: rgb(235, 241, 241);
+    border: white;
+}
+
+/* #search img{
+    display: inline-block;
+} */
+
+#search img{
+    
+    width: 130px;
+    
+}
+
+#line{
+    width: 100%;
+    height: 4px;
+    background-color: rgb(241, 247, 247);
+}
+
+
+
+
+/* for nav bar */
+
+nav{
+    
+    display: flex;
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    justify-content: space-evenly;
+    
+  
+   
+    
+}
+
+nav a{
+    
+    color: black;
+    font-family:"montserrat";
+    font-weight: 600;
+    text-decoration: none;
+     margin-top: 19px;
+
+}
+
+/* icons in navbar */
+
+#icn-lft{
+    float: right;
+    padding: 7px;
+  
+}
+
+#icn-lft a{
+    text-decoration: none;
+    padding-right: 30px;
+    color: black;
+    font-size: 30px;
+    font-weight: 400}
+
+
+/* location bar */
+
+#loct{
+   display: flex;
+   width: 100%;
+  height: auto;
+   background-color: rgb(249, 236, 213);
+   padding-left: 30px;
+}
+
+
+#loct i{
+ font-weight: 100;
+}
+
+#loct p{
+    font-family: "montserrat";
+    font-size: 13px;
+    padding-left: 10px;
+}
+
+
+/* banner no1 */
+#banner{
+    background-image: url(./banner/Stellar_191223_D.webp);
+    background-size: cover;
+    width: 100%;
+    height: 75%;
+}
+
+
+#menu{
+    display: flex;
+    width: 100%;
+    height: 100px;
+justify-content: space-evenly;
+align-items: center;
+}
+
+
+
+#menu span{
+    color: black;
+    font-family: "montserrat";
+    font-size: 20px;
+    font-weight: 450;
+}
+
+
+span:hover{
+    border-bottom: solid 2px rgb(255, 166, 2);
+}
+
+
+#banner-two{
+
+    background: url(./banner/watchbackground.jpg);
+    background-size: cover;
+    max-width: 100%;
+    height: 50%;
+    }
+
+#banner-three{
+    display: flex;
+    width: 100%;
+    height: 30%;
+ 
+    margin: 10px;
+    padding: 20px;
+    justify-content: center;
+}
+
+#banner-three #iner-img{
+    background-image: url(./banner/MTFL.webp);
+     background-size: cover;
+     width: 75%;
+     height: 100%;
+}
+
+     
+
+#txt{
+    width: 100%;
+    height: auto;
+}
+
+
+#txt h3{
+    padding: 10px;
+    font-family: "montserrat";
+    font-weight: 500;
+    text-align: center;
+
+
+}
+
+#img{
+    display: flex;
+  
+    width: 100%;
+    height: 30%;
+    align-items: center;
+    justify-content: space-evenly;
+  
+}
+
+#img img{
+    
+  
+    width: 300px;
+    height: 150px;
+}
+
+nav a:hover{
+    scale: 1.1;
+    color: red;
+  }
+
+  #txt2 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    width: 100%;
+    height: 75px;
+
+  }
+
+  #txt2 h2{
+   font-family: "montserrat";
+   font-size: 27px;
+   font-weight: 520;
+  
+  }
+
+  #banner-four{
+    width: 100%;
+    height: 250px;
+    background-image: url(./banner/watch.jpg);
+    background-size: cover;
+    
+  }
+
+
+  #grid{
+    margin-left: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 100%;
+    height: 650px;
+   
+    padding: 30px;
+  }
+
+  #left{
+    width: 700px;
+    height: 600px;
+   background-image: url(./img/MechanicalE.webp);
+   background-size: cover;
+   background-position: center;
+    float: left;
+  }
+
+  #right{
+    width: 650px;
+    height: 600px;
+    /* background-color: red; */
+    float: left;
+    margin-left: 10px;
+    
+  }
+
+  #up{
+    width: 100%;
+    height: 300px;
+    /* background-color: aquamarine; */
+  }
+
+  #ul{
+    width: 310px;
+    height: 295px;
+   background-image: url(./img/Automatic.webp);
+    float: left;
+  }
+
+  #ur{
+    width: 310px;
+    height: 295px;
+    background-image: url(./img/Quartz.jpg);
+    float: left;
+   
+  }
+
+  #bt{
+    width: 100%;
+    height: 300px;
+  }
+
+  #bl{
+    width: 310px;
+    height: 295px;
+   background-image: url(./img/Chronograph.webp);
+    float: left;
+  }
+
+  #br{
+    width: 310px;
+    height: 295px;
+   background-image: url(./img/Smart.webp);
+    float: left;
+   
+  }
+
+  #recomd{
+    margin-left: 60px;
+    margin-top: 25px;
+    width: 100%;
+    height: 200px;
+    margin-bottom: 20px;
+  
+  }
+
+  #recomd img{
+    
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+  }
+
+  #arrow{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 60px;
+ 
+  }
+
+
+  #arrow img{
+    margin: 10px;
+border-radius: 40px;
+box-shadow: 1px 2px rgba(93, 91, 91, 0.632);
+  }
+
+
+#img2-sec{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    height: 450px;
+
+}
+
+#img2-sec img{
+    width: 450px;
+    height: 520px;
+}
+
+
+#txt3 {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+ 
+}
+
+#txt3 h2{
+    font-family: "montserrat";
+    font-size: 27px;
+    font-weight: 520; 
+}
+
+
+#img3-sec{
+           display: flex;
+            flex-wrap: wrap;
+            justify-content: center;  
+             align-items: center; 
+             gap: 20px
+}
+
+/* #img3-sec img {
+    
+position: relative;
+align-items: center;
+  
+} */
+
+
+#txt4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    background-color: antiquewhite;
+}
+
+#txt4 h2{
+    font-family: "montserrat";
+    font-size: 27px;
+    font-weight: 520; 
+
+}
+
+
+#img4-sec{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;  
+    align-items: center; 
+    gap: 20px;
+    width: 100%;
+    height: auto;
+    background-color: antiquewhite;
+}
+
+#img4-sec img {
+    width: 330px;
+    height: 380px;
+}
+
+#cod{
+
+padding-left: 100px;
+padding-right: 100px;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+margin-top: 85px;
+width: 100%;
+height: 200px;
+background-color: rgba(232, 233, 235, 0.598);
+}
+
+#cod img{
+    
+    width: 120px;
+    height: 100px;
+}
+
+#txt5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+    height: 150px;
+
+}
+
+#txt5 h2 {
+    font-family: "montserrat";
+    font-weight: 425;
+    font-size: 30px;
+
+}
+
+#banner-five {
+    background-image: url(./img/EGift-Desktop.webp);
+    background-size: cover;
+    width: 100%;
+    height: 75%;
+}
+
+#txt6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+    width: 100%;
+    height: 300px;
+    margin-top: 100px;
+}
+
+#txt6 h2 {
+    font-family: "montserrat";
+    font-weight: 500;
+    font-size: 30px;
+}
+
+#txt6 input {
+ margin: 25px;
+ text-decoration: none;
+ width: 150px;
+ height: 45px;
+ border: none;
+ font-weight: 700;
+ background-color: rgb(230, 179, 12);
+}
+
+#txt6 a {
+color: black;
+margin-top: 5px;
+}
+
+
+#scroll{
+    overflow: auto;
+    display: flex;
+    gap: 30px;
+    scroll-snap-type:x mandatory;
+    margin-top: 30px;
+
+}
+
+#scroll img{
+    scroll-snap-align: center;
+    width: 50%;
+    height: 300px;
+    
+   
+  
+}
+
+
+#bottom {
+width: 100%;
+height: 460px;
+background-color: black;
+color: white;
+display: flex;
+justify-content: space-evenly;
+
+padding-top: 30px;
+
+}
+
+
+
+.t1 li{
+    font-family: "montserrat";
+    text-decoration: none;
+    list-style-type:none ;
+    padding-top: 30px;
+ 
+}
+
+li:hover{
+    border-bottom: 0.5px solid white;
+}
+
+#t1{
+    width: 400px;
+    height: 430px;
+    /* background-color: red; */
+    margin-left: 0px;
+}
+  
+#t2{
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    border-top: 0.2px rgb(44, 41, 41) solid;
+}
+
+#blogo{
+    display: flex;
+}
+
+#blogo img{
+   width: 55px;
+   height: 30px;
+   padding-left: 10px;
+    filter: blur(1);
+}
+
+
+#blinks {
+    margin-left:20px ;
+
+
+
+}
+
+
+#blinks a{
+text-decoration: none;
+color: white;
+font-family: "montserrat";
+margin-left: 10px;
+font-size: 13px;
+
+}
+
+/* #m{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 200px;
+    background-color: blanchedalmond;
+
+} */
+
+
+@media only screen and (min-width: 600px){
+     
+}
+
+

@@ -1,0 +1,17 @@
+div{
+   
+
+}
+
+img{
+    max-width: 100%;
+}
+
+.img{
+    border: 1px solid silver;
+    margin: 10px;
+    max-width: 500px;
+    max-height: auto;
+    float: left;
+    padding: 10px;
+}
